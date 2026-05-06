@@ -1,0 +1,33 @@
+.claude-quota-box {
+    spacing: 4px;
+}
+
+.claude-quota-icon {
+    icon-size: 16px;
+}
+
+.claude-quota-label {
+    padding-left: 4px;
+    font-feature-settings: "tnum";
+}
+
+.claude-quota-neutral {
+    color: #c0bfbc;
+}
+
+.claude-quota-ok {
+    color: #8ff0a4;
+}
+
+.claude-quota-warn {
+    color: #f9f06b;
+}
+
+.claude-quota-high {
+    color: #ffa348;
+}
+
+.claude-quota-crit,
+.claude-quota-error {
+    color: #f66151;
+}
