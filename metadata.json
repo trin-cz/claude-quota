@@ -2,7 +2,7 @@
     "uuid": "claude-quota@trin",
     "name": "Claude Quota",
     "description": "Shows current Claude.ai/Claude Code usage quota in the top panel",
-    "shell-version": ["46", "49"],
+    "shell-version": ["46", "49", "50"],
     "settings-schema": "org.gnome.shell.extensions.claude-quota",
     "url": "https://github.com/trin-cz/claude-quota"
 }
